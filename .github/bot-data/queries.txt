@@ -2,3 +2,7 @@
 site:jobs.ashbyhq.com ("software engineer intern" OR "intern") ("startup" OR "series a" OR "seed")
 site:boards.greenhouse.io ("software engineer intern" OR "intern") ("canada" OR "toronto" OR "vancouver")
 site:jobs.lever.co ("software engineer intern" OR "intern") ("canada" OR "toronto" OR "vancouver")
+site:job-boards.greenhouse.io ("software engineer intern" OR "intern") ("canada" OR "toronto" OR "vancouver")
+site:job-boards.greenhouse.io ("intern" OR "co-op") "summer 2027" ("canada" OR "toronto" OR "vancouver" OR "montreal" OR "waterloo")
+site:jobs.lever.co ("intern" OR "co-op") "summer 2027" ("canada" OR "toronto" OR "vancouver" OR "montreal" OR "waterloo")
+site:jobs.ashbyhq.com ("intern" OR "co-op") "2027" ("canada" OR "toronto" OR "vancouver" OR "remote")

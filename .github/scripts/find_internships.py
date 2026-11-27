@@ -269,6 +269,24 @@ def classify(job, company, use_llm=True):
         return fallback
 
 
+TITLE_SUMMER_RE = re.compile(r"\bsummer\b", re.I)
+
+
+def apply_title_season(v, title):
+    """An explicit season/year in the title beats the model's guess.
+    'Winter & Summer 2027' counts as Summer since a summer term is included."""
+    years = [int(y) for y in re.findall(r"\b(20\d\d)\b", title)]
+    if TITLE_SUMMER_RE.search(title):
+        v["season"] = "summer"
+        if TARGET_YEAR in years:
+            v["year"] = TARGET_YEAR
+        return v
+    hs, hy = heuristic_season(title)
+    if hs != "unclear":
+        v["season"], v["year"] = hs, hy
+    return v
+
+
 def decide_season(v):
     """Return 'Summer' to keep a posting, or None to skip it. Off-season roles are skipped."""
     if not (v["tech_role"] and v["canada_ok"]):
@@ -332,10 +350,13 @@ def main():
             known.add(key)
             seen[key] = datetime.now().strftime("%Y-%m-%d")  # remember rejects too
             company = company_name(src, slug, names)
-            v = classify(job, company, use_llm)
+            v = apply_title_season(classify(job, company, use_llm), job["title"])
             season = decide_season(v)
             if not season:
                 skipped += 1
+                print(f"  rejected: {company}: {job['title']} "
+                      f"(tech={v['tech_role']}, canada={v['canada_ok']}, "
+                      f"{v['season']} {v['year']}) {v['reason']}")
                 continue
             added.append((make_listing(company, job, season), v))
             if v["season"] == "unclear":
@@ -343,6 +364,15 @@ def main():
         time.sleep(0.3)
 
     print(f"{len(added)} new postings, {skipped} rejected, {len(flagged)} with unclear season.")
+
+    if not dry:
+        # Save these every run, so rejects aren't re-judged next time and
+        # discovered boards are kept even when nothing new was added.
+        SEEN.write_text(json.dumps(seen, indent=2, sort_keys=True))
+        NAMES.write_text(json.dumps(names, indent=2, sort_keys=True))
+        COMPANIES.write_text("# One board per line as source:slug (ashby, greenhouse, or lever).\n"
+                             "# The bot appends boards it discovers.\n" + "\n".join(sorted(boards)) + "\n")
+
     if not added:
         return
 
@@ -363,10 +393,6 @@ def main():
 
     listings.extend(l for l, _ in added)
     LISTINGS.write_text(json.dumps(listings, indent=4))
-    SEEN.write_text(json.dumps(seen, indent=2, sort_keys=True))
-    NAMES.write_text(json.dumps(names, indent=2, sort_keys=True))
-    COMPANIES.write_text("# One board per line as source:slug (ashby, greenhouse, or lever).\n"
-                         "# The bot appends boards it discovers.\n" + "\n".join(sorted(boards)) + "\n")
     PR_BODY.write_text("\n".join(body) + "\n")
 
 
