@@ -466,5 +466,103 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "5208a656-8b2f-4b5d-b65b-44acad16148d",
+        "title": "Software Engineering Intern - Applications, Infotainment & Mobile (January - August 2027)",
+        "active": true,
+        "date_updated": 1795910811,
+        "is_visible": true,
+        "date_posted": 1795910811,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/bc8e38eb-b68c-4234-a06a-99875df7d600",
+        "locations": [
+            "Vancouver, British Columbia",
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "b4ad8f75-2067-4ce3-9e90-ade155d9f90b",
+        "title": "Software Engineering Intern - Vehicle Controls (January - August 2027)",
+        "active": true,
+        "date_updated": 1795910842,
+        "is_visible": true,
+        "date_posted": 1795910842,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b",
+        "locations": [
+            "Vancouver, British Columbia"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "cda785a3-8717-48c1-9aca-4f811458bd4a",
+        "title": "Software Engineering Intern - Applications (Summer 2027)",
+        "active": true,
+        "date_updated": 1795910882,
+        "is_visible": true,
+        "date_posted": 1795910882,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+        "locations": [
+            "Vancouver, British Columbia",
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "ff76f0f2-d371-4861-9f3e-6cd796997b72",
+        "title": "Software Engineering Intern - Connected Systems (Summer 2027)",
+        "active": true,
+        "date_updated": 1795910906,
+        "is_visible": true,
+        "date_posted": 1795910906,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+        "locations": [
+            "Vancouver, British Columbia"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "e993426f-b635-4595-8b94-f7c8ca69151c",
+        "title": "Software Engineering Intern - Vehicle Controls (Summer 2027)",
+        "active": true,
+        "date_updated": 1795910922,
+        "is_visible": true,
+        "date_posted": 1795910922,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+        "locations": [
+            "Vancouver, British Columbia"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "6dffd174-bf76-4404-b5d4-8d9667948d5a",
+        "title": "Software Engineering Intern - Embedded Platforms (Summer 2027)",
+        "active": true,
+        "date_updated": 1795910945,
+        "is_visible": true,
+        "date_posted": 1795910945,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1",
+        "locations": [
+            "Vancouver, British Columbia"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
