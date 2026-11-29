@@ -119,7 +119,6 @@ lever:fullscript
 lever:gomaterials
 lever:jobgether
 lever:kepler
-lever:leverdemo-8
 lever:magnetforensics
 lever:matchgroup
 lever:nimblerx

@@ -25,7 +25,7 @@ import time
 import uuid
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlparse, urlunparse
+from urllib.parse import unquote, urlparse, urlunparse
 
 import requests
 
@@ -59,6 +59,7 @@ SOURCE_PATTERNS = [
     ("lever", re.compile(r"jobs\.lever\.co/([^/?#]+)")),
 ]
 IGNORED_SLUGS = {"embed", "v1", "api", "careers", "jobs"}
+IGNORED_SLUG_PREFIXES = ("leverdemo",)  # Lever's test boards
 
 
 # ---------- small helpers ----------
@@ -196,14 +197,20 @@ FETCHERS = {"ashby": fetch_ashby, "greenhouse": fetch_greenhouse, "lever": fetch
 
 # ---------- 3. rule filter ----------
 
-def passes_rules(job):
-    if not job.get("url") or not INTERN_RE.search(job["title"]):
-        return False
+def in_canada(job):
+    """True when a listed location is in Canada. Decided by rules, not the model."""
     blob = " | ".join(job["locations"]).lower()
     if job["country"].lower() in ("canada", "ca") or any(h in blob for h in CANADA_HINTS):
         return True
-    if PROVINCE_RE.search(" | ".join(job["locations"])):
+    return bool(PROVINCE_RE.search(" | ".join(job["locations"])))
+
+
+def passes_rules(job):
+    if not job.get("url") or not INTERN_RE.search(job["title"]):
+        return False
+    if in_canada(job):
         return True
+    blob = " | ".join(job["locations"]).lower()
     return job["remote"] or "remote" in blob  # the model decides if remote is open to Canada
 
 
@@ -269,21 +276,67 @@ def classify(job, company, use_llm=True):
         return fallback
 
 
-TITLE_SUMMER_RE = re.compile(r"\bsummer\b", re.I)
+TECH_TITLE_RE = re.compile(
+    r"\b(software|developer|development engineer|data|machine learning|ml|ai|security|cyber"
+    r"|product manag\w*|devops|sre|backend|back-end|frontend|front-end|full[- ]?stack|mobile"
+    r"|ios|android|web|cloud|infrastructure|quant\w*|applied scientist|research scientist"
+    r"|computer science|firmware|embedded software)\b", re.I)
+IT_TITLE_RE = re.compile(r"\bIT\b")  # case-sensitive so "it" in a sentence doesn't match
+
+MONTHS = {
+    "january": "winter", "jan": "winter", "february": "winter", "feb": "winter",
+    "march": "winter", "mar": "winter", "april": "winter", "apr": "winter",
+    "may": "summer", "june": "summer", "jun": "summer", "july": "summer", "jul": "summer",
+    "august": "summer", "aug": "summer", "september": "fall", "sept": "fall", "sep": "fall",
+    "october": "fall", "oct": "fall", "november": "fall", "nov": "fall",
+    "december": "fall", "dec": "fall",
+}
+SEASON_WORD_RE = re.compile(r"\b(summer|fall|autumn|winter|spring)\b", re.I)
+# A month only counts when a year follows it ("January 2027", "January - August 2027"),
+# so words like "may" in a sentence are ignored.
+MONTH_RE = re.compile(
+    r"\b(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?"
+    r"(?=(?:\s*\d{1,2},?)?(?:\s*[-\u2013to]+\s*[a-z]+\.?)?\s*,?\s*20\d\d)", re.I)
 
 
-def apply_title_season(v, title):
-    """An explicit season/year in the title beats the model's guess.
-    'Winter & Summer 2027' counts as Summer since a summer term is included."""
-    years = [int(y) for y in re.findall(r"\b(20\d\d)\b", title)]
-    if TITLE_SUMMER_RE.search(title):
+def text_seasons(text):
+    """Seasons the text actually names, from season words and month + year."""
+    found = {m.lower().replace("autumn", "fall") for m in SEASON_WORD_RE.findall(text or "")}
+    found |= {MONTHS[m.lower()] for m in MONTH_RE.findall(text or "")}
+    return found
+
+
+def apply_rules(v, job):
+    """Override the model where plain rules are more reliable."""
+    title = job["title"]
+    # Tech: an obviously technical title is tech, whatever the model said.
+    if TECH_TITLE_RE.search(title) or IT_TITLE_RE.search(title):
+        v["tech_role"] = True
+    # Canada: a Canadian location settles it. Only remote roles are left to the model.
+    if in_canada(job):
+        v["canada_ok"] = True
+    elif not (job["remote"] or "remote" in " | ".join(job["locations"]).lower()):
+        v["canada_ok"] = False
+    # Year: drop a year the posting never mentions.
+    text = title + " " + job["desc"][:3000]
+    if v["year"] is not None and str(v["year"]) not in text:
+        v["year"] = None
+    title_years = [int(y) for y in re.findall(r"\b(20\d\d)\b", title)]
+    if title_years:
+        v["year"] = TARGET_YEAR if TARGET_YEAR in title_years else title_years[0]
+    # Season: the title wins. Any summer in the title counts as Summer
+    # ("Winter & Summer 2027", "January - August 2027").
+    ts = text_seasons(title)
+    if "summer" in ts:
         v["season"] = "summer"
-        if TARGET_YEAR in years:
-            v["year"] = TARGET_YEAR
-        return v
-    hs, hy = heuristic_season(title)
-    if hs != "unclear":
-        v["season"], v["year"] = hs, hy
+    elif ts:
+        v["season"] = sorted(ts)[0]
+    elif v["season"] in ("fall", "winter", "spring"):
+        ds = text_seasons(job["desc"][:3000])
+        if v["season"] not in ds:
+            # The model named a season the posting never mentions. Use the one season
+            # the description does name, otherwise treat it as unclear.
+            v["season"] = ds.pop() if len(ds) == 1 else "unclear"
     return v
 
 
@@ -310,7 +363,9 @@ def company_name(src, slug, names):
         name = None
         if src == "greenhouse":
             name = (get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}") or {}).get("name")
-        names[key] = name or pretty_company(slug)
+        names[key] = name or pretty_company(unquote(slug))
+    if "%" in names[key]:  # fix names saved before slugs were decoded
+        names[key] = pretty_company(unquote(slug))
     return names[key]
 
 
@@ -332,7 +387,8 @@ def main():
     DATA.mkdir(parents=True, exist_ok=True)
 
     boards = set(read_lines(COMPANIES)) | discover_boards(read_lines(QUERIES))
-    boards = {b for b in boards if b.split(":", 1)[0] in FETCHERS}
+    boards = {b for b in boards if b.split(":", 1)[0] in FETCHERS
+              and not b.split(":", 1)[1].startswith(IGNORED_SLUG_PREFIXES)}
     print(f"Checking {len(boards)} company boards.")
 
     listings = read_json(LISTINGS, [])
@@ -350,7 +406,7 @@ def main():
             known.add(key)
             seen[key] = datetime.now().strftime("%Y-%m-%d")  # remember rejects too
             company = company_name(src, slug, names)
-            v = apply_title_season(classify(job, company, use_llm), job["title"])
+            v = apply_rules(classify(job, company, use_llm), job)
             season = decide_season(v)
             if not season:
                 skipped += 1
