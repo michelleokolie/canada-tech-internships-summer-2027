@@ -564,5 +564,300 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Realmalliance",
+        "id": "00f87ca2-a305-45ee-9817-c93ff6296674",
+        "title": "Software Engineer - Intern",
+        "active": true,
+        "date_updated": 1796097348,
+        "is_visible": true,
+        "date_posted": 1796097348,
+        "url": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a",
+        "locations": [
+            "Remote"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Yotta",
+        "id": "fe8bf7d2-1011-4b45-8529-c3dc2f1b2d2f",
+        "title": "Research Engineer Intern - AI Systems",
+        "active": true,
+        "date_updated": 1796097574,
+        "is_visible": true,
+        "date_posted": 1796097574,
+        "url": "https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3",
+        "locations": [
+            "United States",
+            "Hong Kong",
+            "Canada",
+            "Singapore"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cresta",
+        "id": "9abc4fa9-890f-4375-98a3-ae77213ac5e0",
+        "title": "AI Quality Assurance Intern",
+        "active": true,
+        "date_updated": 1796097599,
+        "is_visible": true,
+        "date_posted": 1796097599,
+        "url": "https://job-boards.greenhouse.io/cresta/jobs/5047247008",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cresta",
+        "id": "21055d04-0adc-4ed9-81cb-5fb2c731be86",
+        "title": "Forward Deployed Engineering Intern (AI Agent)",
+        "active": true,
+        "date_updated": 1796097618,
+        "is_visible": true,
+        "date_posted": 1796097618,
+        "url": "https://job-boards.greenhouse.io/cresta/jobs/5106468008",
+        "locations": [
+            "Toronto, Canada (Hybrid)"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cresta",
+        "id": "9e4056ff-c0b6-43cf-aa4f-287ded8b5c47",
+        "title": "Machine Learning Engineering Intern",
+        "active": true,
+        "date_updated": 1796097638,
+        "is_visible": true,
+        "date_posted": 1796097638,
+        "url": "https://job-boards.greenhouse.io/cresta/jobs/4123863008",
+        "locations": [
+            "Toronto, Canada (Hybrid)"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cresta",
+        "id": "da9c87bf-7336-4368-b80a-f8a459b297a2",
+        "title": "Product Design Intern for AI and Human Agents Platform",
+        "active": true,
+        "date_updated": 1796097656,
+        "is_visible": true,
+        "date_posted": 1796097656,
+        "url": "https://job-boards.greenhouse.io/cresta/jobs/4476000008",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cresta",
+        "id": "bcb7f5c8-63cf-4824-bac7-dee4bd523883",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "date_updated": 1796097675,
+        "is_visible": true,
+        "date_posted": 1796097675,
+        "url": "https://job-boards.greenhouse.io/cresta/jobs/4123841008",
+        "locations": [
+            "Toronto Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "G-P",
+        "id": "feaf14a4-3c67-4631-b73b-e5a2559a42d6",
+        "title": "Software Engineering Intern (6-Month Placement: January \u2013 June 2027)",
+        "active": true,
+        "date_updated": 1796097718,
+        "is_visible": true,
+        "date_posted": 1796097718,
+        "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003",
+        "locations": [
+            "Ireland (Remote-First)"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "51fadf06-3b7b-44ef-b228-237f5f8efffc",
+        "title": "AI Software Intern (Canada)",
+        "active": true,
+        "date_updated": 1796097770,
+        "is_visible": true,
+        "date_posted": 1796097770,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+        "locations": [
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "94048bc3-45de-466e-b61b-ff97a752e6a6",
+        "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+        "active": true,
+        "date_updated": 1796097790,
+        "is_visible": true,
+        "date_posted": 1796097790,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+        "locations": [
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "edfbeaec-540c-4414-9354-6c74a1b232d1",
+        "title": "GTM (FAE & Customer Success) and Product Intern",
+        "active": true,
+        "date_updated": 1796097829,
+        "is_visible": true,
+        "date_posted": 1796097829,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007",
+        "locations": [
+            "Santa Clara, California, United States",
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "cc3ac44f-eaac-4e55-852b-23c1f5805a56",
+        "title": "Hardware Intern - AI HW & SoC (Canada)",
+        "active": true,
+        "date_updated": 1796097849,
+        "is_visible": true,
+        "date_posted": 1796097849,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
+        "locations": [
+            "Ottawa, Ontario, Canada",
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "41294c94-2d86-4d1d-8260-b427dae1ff83",
+        "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
+        "active": true,
+        "date_updated": 1796097869,
+        "is_visible": true,
+        "date_posted": 1796097869,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
+        "locations": [
+            "Toronto, Ontario, Canada",
+            "Toronto, Ontario, Canada",
+            "Vancouver, British Columbia, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zynga Early Careers",
+        "id": "e6bcf842-9265-4362-acc5-1165ac0a91eb",
+        "title": "Product Management Intern",
+        "active": true,
+        "date_updated": 1796097893,
+        "is_visible": true,
+        "date_posted": 1796097893,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zynga Early Careers",
+        "id": "06ef322a-8056-42bb-9bb0-03d5d26ec582",
+        "title": "Product Management Intern",
+        "active": true,
+        "date_updated": 1796097906,
+        "is_visible": true,
+        "date_posted": 1796097906,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zynga Early Careers",
+        "id": "84281ba1-dc60-48e1-8d75-309d042cb44a",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "date_updated": 1796097927,
+        "is_visible": true,
+        "date_posted": 1796097927,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zynga Early Careers",
+        "id": "b04bc53f-4f52-4e99-8368-dca28d36ba71",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "date_updated": 1796097940,
+        "is_visible": true,
+        "date_posted": 1796097940,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zynga Early Careers",
+        "id": "27f7e1e4-ae92-4b1e-8296-f9bcdaac1493",
+        "title": "Technical Art Intern",
+        "active": true,
+        "date_updated": 1796097961,
+        "is_visible": true,
+        "date_posted": 1796097961,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
