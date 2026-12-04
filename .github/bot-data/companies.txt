@@ -1,18 +1,24 @@
 # One board per line as source:slug (ashby, greenhouse, or lever).
 # The bot appends boards it discovers.
 ashby:1password
+ashby:7shifts
 ashby:adaptivesecurity
 ashby:alan
 ashby:amplify
 ashby:antares
 ashby:apex-technology-inc
 ashby:applied
+ashby:armadin
+ashby:astro-mechanica
 ashby:base-power
 ashby:baseten
+ashby:bedrock-robotics
 ashby:benchling
+ashby:blacksmith
 ashby:certa
 ashby:clera
 ashby:clickhouse
+ashby:clipboard
 ashby:clipbook
 ashby:cohere
 ashby:colonist
@@ -67,6 +73,8 @@ ashby:ramp
 ashby:range
 ashby:realmalliance
 ashby:reedsy
+ashby:regent
+ashby:replit
 ashby:rivianvw.tech
 ashby:semgrep
 ashby:sentry
@@ -74,11 +82,13 @@ ashby:serval
 ashby:shield
 ashby:sierra
 ashby:spacial
+ashby:steel
 ashby:successionai
 ashby:super.com
 ashby:superhuman%20platform%20inc
 ashby:tessera-labs
 ashby:trulioo-coopandinterns
+ashby:vital-lyfe
 ashby:vocca
 ashby:voleon
 ashby:voodoo
@@ -107,6 +117,7 @@ greenhouse:geotab
 greenhouse:globalizationpartners
 greenhouse:gusto
 greenhouse:hasbro
+greenhouse:heartflowinc
 greenhouse:heygen
 greenhouse:hootsuite
 greenhouse:icapitalnetwork
@@ -140,6 +151,7 @@ greenhouse:zyngacareers
 greenhouse:zyngaearlycareers
 lever:achievers
 lever:bhvr
+lever:cscgeneration-2
 lever:deepgenomics
 lever:drivetrain
 lever:eqbank
@@ -148,6 +160,7 @@ lever:extremenetworks
 lever:frontapp
 lever:fullscript
 lever:geocomply-2
+lever:getwingapp
 lever:gomaterials
 lever:gorh
 lever:harrisonst
