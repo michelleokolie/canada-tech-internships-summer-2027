@@ -859,5 +859,53 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "34ae62de-d595-44e2-9355-8ac1e2074d64",
+        "title": "Data Engineering Intern - AI & Analytics (Summer 2027)",
+        "active": true,
+        "date_updated": 1796372524,
+        "is_visible": true,
+        "date_posted": 1796372524,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Steel",
+        "id": "384e266b-325c-42c9-af37-fd7941f728e6",
+        "title": "Software Engineer Intern (Summer 2027)",
+        "active": true,
+        "date_updated": 1796372545,
+        "is_visible": true,
+        "date_posted": 1796372545,
+        "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
+        "locations": [
+            "Toronto"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Tenstorrent University Jobs",
+        "id": "134e4d7f-b818-4406-b357-a46dd6c5e926",
+        "title": "IT Systems Administrator Co-Op",
+        "active": true,
+        "date_updated": 1796372626,
+        "is_visible": true,
+        "date_posted": 1796372626,
+        "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
+        "locations": [
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]

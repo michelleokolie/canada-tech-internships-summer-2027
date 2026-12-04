@@ -21,6 +21,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Tenstorrent University Jobs | IT Systems Administrator Co-Op | Toronto, Ontario, Canada | <a href="https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
+| Steel | Software Engineer Intern (Summer 2027) | Toronto | <a href="https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
+| Rivianvw.tech | Data Engineering Intern - AI & Analytics (Summer 2027) | Toronto, Ontario | <a href="https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Zynga Early Careers | Technical Art Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ↳ | Software Engineering Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ↳ | Software Engineering Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
