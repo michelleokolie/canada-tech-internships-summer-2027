@@ -2,6 +2,7 @@
 # The bot appends boards it discovers.
 ashby:1password
 ashby:adaptivesecurity
+ashby:afterquery
 ashby:alan
 ashby:amplify
 ashby:antares
@@ -9,7 +10,9 @@ ashby:apex-technology-inc
 ashby:applied
 ashby:base-power
 ashby:baseten
+ashby:bedrock-robotics
 ashby:benchling
+ashby:blacksmith
 ashby:certa
 ashby:clera
 ashby:clickhouse
@@ -22,6 +25,7 @@ ashby:composio
 ashby:comstruct
 ashby:crusoe
 ashby:cyvl
+ashby:dandy
 ashby:decagon
 ashby:directive
 ashby:eightsleep
@@ -40,9 +44,12 @@ ashby:instructure
 ashby:integrate
 ashby:interview-kickstart
 ashby:junipersquare
+ashby:k-id
 ashby:kognitos
 ashby:latitude-global
 ashby:litmus
+ashby:maintainx
+ashby:maki
 ashby:maxima
 ashby:meadow
 ashby:melotech
@@ -67,6 +74,7 @@ ashby:ramp
 ashby:range
 ashby:realmalliance
 ashby:reedsy
+ashby:rescale
 ashby:rivianvw.tech
 ashby:semgrep
 ashby:sentry
@@ -77,11 +85,15 @@ ashby:spacial
 ashby:successionai
 ashby:super.com
 ashby:superhuman%20platform%20inc
+ashby:tacto
+ashby:talos-trading
+ashby:teamworks
 ashby:tessera-labs
 ashby:trulioo-coopandinterns
 ashby:vocca
 ashby:voleon
 ashby:voodoo
+ashby:wayve
 ashby:whatnot
 ashby:yotta
 ashby:zettabyte-space
@@ -107,10 +119,13 @@ greenhouse:geotab
 greenhouse:globalizationpartners
 greenhouse:gusto
 greenhouse:hasbro
+greenhouse:hatchinternships
+greenhouse:heartflowinc
 greenhouse:heygen
 greenhouse:hootsuite
 greenhouse:icapitalnetwork
 greenhouse:imc
+greenhouse:internaljobsatlush
 greenhouse:internshiplist2000
 greenhouse:kensingtontours
 greenhouse:khanacademy
@@ -145,6 +160,7 @@ lever:drivetrain
 lever:eqbank
 lever:evr
 lever:extremenetworks
+lever:finix
 lever:frontapp
 lever:fullscript
 lever:geocomply-2
@@ -158,6 +174,8 @@ lever:matchgroup
 lever:nimblerx
 lever:riocan
 lever:shyftlabs
+lever:sonatype
+lever:spotify
 lever:thinkingbox
 lever:tsmg
 lever:veeva
