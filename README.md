@@ -21,6 +21,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Zenithon | Stagiaire, apprentissage automatique pour la conception / Machine Learning for Design Intern | Montreal | <a href="https://jobs.ashbyhq.com/zenithon/7451bfb7-d4bb-4977-87d6-df6433d12631?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Wayve | Intern, Spatial AI | Vancouver, Canada</br>Sunnyvale, California USA | <a href="https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Rivianvw.tech | Data Engineering Intern - AI & Analytics (May - December 2027) | Toronto, Ontario | <a href="https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Kepler | IT Intern (May 2027) (4 - 8 months) | Toronto, Ontario | <a href="https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Zynga Early Careers | Technical Art Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ↳ | Software Engineering Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ↳ | Software Engineering Intern | Toronto, Canada | <a href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004?utm_source=michellesinternshiplist"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
