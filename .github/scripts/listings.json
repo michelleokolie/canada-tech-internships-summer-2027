@@ -859,5 +859,70 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "1883c7e0-62b5-430f-b2b2-3d12de75eb1d",
+        "title": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+        "active": true,
+        "date_updated": 1796971187,
+        "is_visible": true,
+        "date_posted": 1796971187,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Wayve",
+        "id": "bb0b4c9d-08ae-4a2a-beec-c8f434f008d2",
+        "title": "Intern, Spatial AI",
+        "active": true,
+        "date_updated": 1796971246,
+        "is_visible": true,
+        "date_posted": 1796971246,
+        "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+        "locations": [
+            "Vancouver, Canada",
+            "Sunnyvale, California USA"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Zenithon",
+        "id": "239c886e-bd70-4b09-bbdc-f8590a967cef",
+        "title": "Stagiaire, apprentissage automatique pour la conception / Machine Learning for Design Intern",
+        "active": true,
+        "date_updated": 1796971256,
+        "is_visible": true,
+        "date_posted": 1796971256,
+        "url": "https://jobs.ashbyhq.com/zenithon/7451bfb7-d4bb-4977-87d6-df6433d12631",
+        "locations": [
+            "Montreal"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Kepler",
+        "id": "62057d97-cb11-4673-a0bd-b0614badf688",
+        "title": "IT Intern (May 2027) (4 - 8 months)",
+        "active": true,
+        "date_updated": 1796971433,
+        "is_visible": true,
+        "date_posted": 1796971433,
+        "url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
