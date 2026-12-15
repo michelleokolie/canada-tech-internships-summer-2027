@@ -859,5 +859,102 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Opusclip",
+        "id": "29e37763-9076-4b96-9e2b-3401f0ee9366",
+        "title": "Customer Experience Test Automation Intern",
+        "active": true,
+        "date_updated": 1797332038,
+        "is_visible": true,
+        "date_posted": 1797332038,
+        "url": "https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818",
+        "locations": [
+            "Burnaby"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "ffa13d31-44ff-4597-a938-aa83cee28a39",
+        "title": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+        "active": true,
+        "date_updated": 1797332128,
+        "is_visible": true,
+        "date_posted": 1797332128,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Wayve",
+        "id": "fb48db31-1910-4ff3-b128-f74133189b42",
+        "title": "Intern, Spatial AI",
+        "active": true,
+        "date_updated": 1797332212,
+        "is_visible": true,
+        "date_posted": 1797332212,
+        "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+        "locations": [
+            "Vancouver, Canada",
+            "Sunnyvale, California USA"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "fd51660d-0606-4d27-8484-b14d8f0c000f",
+        "title": "Digital Design Engineer Intern (Toronto)",
+        "active": true,
+        "date_updated": 1797332251,
+        "is_visible": true,
+        "date_posted": 1797332251,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731399005",
+        "locations": [
+            "Toronto, Ontario, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "089b27d3-6528-4805-a1d6-808ca015f216",
+        "title": "Firmware Engineer Intern (Ottawa)",
+        "active": true,
+        "date_updated": 1797332274,
+        "is_visible": true,
+        "date_posted": 1797332274,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "535b3d2c-fc03-4156-9c14-c0ddbfaa9cef",
+        "title": "Firmware Engineer Intern Summer Co-op",
+        "active": true,
+        "date_updated": 1797332286,
+        "is_visible": true,
+        "date_posted": 1797332286,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
