@@ -859,5 +859,119 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Opusclip",
+        "id": "3c63ccea-2146-42f2-a6c4-bf6327fa197f",
+        "title": "Customer Experience Test Automation Intern",
+        "active": true,
+        "date_updated": 1797532167,
+        "is_visible": true,
+        "date_posted": 1797532167,
+        "url": "https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818",
+        "locations": [
+            "Burnaby"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "619f0c4f-260d-4dd3-b09f-a266c2f454f0",
+        "title": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+        "active": true,
+        "date_updated": 1797532319,
+        "is_visible": true,
+        "date_posted": 1797532319,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Superhuman platform inc",
+        "id": "b0f96c6d-c79f-4099-8b07-70d9af924f8f",
+        "title": "Machine Learning Research Intern",
+        "active": true,
+        "date_updated": 1797532519,
+        "is_visible": true,
+        "date_posted": 1797532519,
+        "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
+        "locations": [
+            "Hub - Toronto",
+            "Hub - New York"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Veeda Ai",
+        "id": "8a418e4e-3088-4af3-ac4a-6c9f94a37b6e",
+        "title": "Internship - Software Engineering",
+        "active": true,
+        "date_updated": 1797532545,
+        "is_visible": true,
+        "date_posted": 1797532545,
+        "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+        "locations": [
+            "Toronto"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Wayve",
+        "id": "0adbcee7-71e5-40bb-b54b-c1dfc42267b6",
+        "title": "Intern, Spatial AI",
+        "active": true,
+        "date_updated": 1797532612,
+        "is_visible": true,
+        "date_posted": 1797532612,
+        "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+        "locations": [
+            "Vancouver, Canada",
+            "Sunnyvale, California USA"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "2e15d4f1-7e2e-468d-a1b9-d238847bdfbb",
+        "title": "Firmware Engineer Intern (Ottawa)",
+        "active": true,
+        "date_updated": 1797532675,
+        "is_visible": true,
+        "date_posted": 1797532675,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "f369359e-5667-4e8c-a985-68086df4a38e",
+        "title": "Firmware Engineer Intern Summer Co-op",
+        "active": true,
+        "date_updated": 1797532686,
+        "is_visible": true,
+        "date_posted": 1797532686,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
