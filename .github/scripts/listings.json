@@ -859,5 +859,134 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Opusclip",
+        "id": "81596d93-f6e0-4784-87ec-40b0b0fa3358",
+        "title": "Customer Experience Test Automation Intern",
+        "active": true,
+        "date_updated": 1798500340,
+        "is_visible": true,
+        "date_posted": 1798500340,
+        "url": "https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818",
+        "locations": [
+            "Burnaby"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Rivianvw.tech",
+        "id": "3dabbc06-312c-4d7c-9fe5-9910d2fc1686",
+        "title": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+        "active": true,
+        "date_updated": 1798500444,
+        "is_visible": true,
+        "date_posted": 1798500444,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Superhuman platform inc",
+        "id": "731f50ad-88bc-4ff1-bd8c-face2302d3cb",
+        "title": "Machine Learning Research Intern",
+        "active": true,
+        "date_updated": 1798500476,
+        "is_visible": true,
+        "date_posted": 1798500476,
+        "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
+        "locations": [
+            "Hub - Toronto",
+            "Hub - New York"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Veeda Ai",
+        "id": "f79bd8b2-6db2-47e0-bb11-965e8d465aa9",
+        "title": "Internship - Software Engineering",
+        "active": true,
+        "date_updated": 1798500503,
+        "is_visible": true,
+        "date_posted": 1798500503,
+        "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+        "locations": [
+            "Toronto"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "169d7772-7fbb-4f1a-8e36-761d820ca887",
+        "title": "Firmware Engineer Intern (Ottawa)",
+        "active": true,
+        "date_updated": 1798500600,
+        "is_visible": true,
+        "date_posted": 1798500600,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Astera Labs Early Career - North America 2027",
+        "id": "e1e9a1d5-61cc-45bc-8aeb-aa7162b3abbf",
+        "title": "Firmware Engineer Intern Summer Co-op",
+        "active": true,
+        "date_updated": 1798500608,
+        "is_visible": true,
+        "date_posted": 1798500608,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Acceldata",
+        "id": "6810e9b8-abc9-414a-b3f7-3d007d4abb93",
+        "title": "Software Engineering Co-op",
+        "active": true,
+        "date_updated": 1798500703,
+        "is_visible": true,
+        "date_posted": 1798500703,
+        "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
+        "locations": [
+            "Kitchener"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Kepler",
+        "id": "93a315ce-9e4d-48f3-bc77-4ab005bccac4",
+        "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+        "active": true,
+        "date_updated": 1798500952,
+        "is_visible": true,
+        "date_posted": 1798500952,
+        "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+        "locations": [
+            "Toronto, Ontario"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
