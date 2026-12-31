@@ -988,5 +988,56 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cologix",
+        "id": "dd4be734-28eb-4722-83d8-e750ecd95425",
+        "title": "Summer Internship - Data Center AI and Software Development",
+        "active": true,
+        "date_updated": 1798749414,
+        "is_visible": true,
+        "date_posted": 1798749414,
+        "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cologix",
+        "id": "2052f8b0-f8ef-457d-be5b-75f5480f41f9",
+        "title": "Summer Internship - IT Project Management / Analyst",
+        "active": true,
+        "date_updated": 1798749432,
+        "is_visible": true,
+        "date_posted": 1798749432,
+        "url": "https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5",
+        "locations": [
+            "Denver,  CO",
+            "Columbus, OH"
+        ],
+        "season": "Summer",
+        "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cologix",
+        "id": "af20702b-6666-40ca-9c9c-1a1780fdf83e",
+        "title": "Summer Internship: Business Intelligence & Data Analytics",
+        "active": true,
+        "date_updated": 1798749469,
+        "is_visible": true,
+        "date_posted": 1798749469,
+        "url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade",
+        "locations": [
+            "Denver,  CO",
+            "Columbus, OH",
+            "Ashburn, VA"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]
