@@ -988,5 +988,22 @@
         ],
         "season": "Summer",
         "company_url": ""
+    },
+    {
+        "source": "internship-bot",
+        "company_name": "Cologix",
+        "id": "252cc200-e1da-419b-a410-075eda655466",
+        "title": "Summer Internship - IT Project Management / Analyst",
+        "active": true,
+        "date_updated": 1798690809,
+        "is_visible": true,
+        "date_posted": 1798690809,
+        "url": "https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5",
+        "locations": [
+            "Denver,  CO",
+            "Columbus, OH"
+        ],
+        "season": "Summer",
+        "company_url": ""
     }
 ]

@@ -9,9 +9,11 @@ ashby:amplify
 ashby:antares
 ashby:apex-technology-inc
 ashby:applied
+ashby:ashby
 ashby:base-power
 ashby:baseten
 ashby:benchling
+ashby:beparallel
 ashby:blacksmith
 ashby:certa
 ashby:clera
@@ -32,11 +34,14 @@ ashby:directive
 ashby:eightsleep
 ashby:espa
 ashby:etched
+ashby:evenup
 ashby:fab2
 ashby:forus
 ashby:frontcareers
 ashby:geniusai
+ashby:graspium
 ashby:gray%20swan%20ai
+ashby:gridcare
 ashby:hadrian-automation
 ashby:handshake
 ashby:harvey
@@ -53,7 +58,9 @@ ashby:isaacoperations
 ashby:junipersquare
 ashby:kognitos
 ashby:latitude-global
+ashby:leland
 ashby:litmus
+ashby:make-matter
 ashby:maxima
 ashby:meadow
 ashby:melotech
@@ -96,6 +103,7 @@ ashby:spacial
 ashby:successionai
 ashby:super.com
 ashby:superhuman%20platform%20inc
+ashby:terac
 ashby:tessera-labs
 ashby:trulioo-coopandinterns
 ashby:veeda-ai
@@ -131,6 +139,8 @@ greenhouse:geotab
 greenhouse:globalizationpartners
 greenhouse:gusto
 greenhouse:hasbro
+greenhouse:hatchinternships
+greenhouse:heartflowinc
 greenhouse:heygen
 greenhouse:hootsuite
 greenhouse:icapitalnetwork
@@ -144,6 +154,7 @@ greenhouse:lyft
 greenhouse:mdbgeneralreferrals
 greenhouse:mercury
 greenhouse:mozilla
+greenhouse:national
 greenhouse:opentable
 greenhouse:pagerduty
 greenhouse:privateblock
@@ -169,6 +180,7 @@ lever:acceldata
 lever:achievers
 lever:bhvr
 lever:certik
+lever:cologix
 lever:deepgenomics
 lever:drivetrain
 lever:eqbank
